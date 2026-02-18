@@ -18,7 +18,7 @@ Your app will be accessible 24/7 from any device, even when your laptop is off!
    - **Build Command**: `pip install -r requirements-web.txt`
    - **Start Command**: `gunicorn web_app:app`
    - **Environment Variables**:
-     - `GROQ_API_KEY` = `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`
+     - `GROQ_API_KEY` = `your-api-key-here` (API key is embedded in code)
 6. Click "Create Web Service"
 7. Wait 5-10 minutes
 8. Your URL: `https://gemy-ai-assistant.onrender.com`
@@ -37,7 +37,7 @@ Your app will be accessible 24/7 from any device, even when your laptop is off!
 3. Click "New Project" → "Deploy from GitHub repo"
 4. Select your repo
 5. Add environment variable:
-   - `GROQ_API_KEY` = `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`
+   - `GROQ_API_KEY` = `your-api-key-here` (API key is embedded in code)
 6. Railway auto-detects settings from `railway.json`
 7. Your URL: `https://your-app.up.railway.app`
 
@@ -53,7 +53,7 @@ Your app will be accessible 24/7 from any device, even when your laptop is off!
 ```bash
 fly auth signup
 fly launch
-fly secrets set GROQ_API_KEY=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
+fly secrets set GROQ_API_KEY=your-api-key-here
 fly deploy
 ```
 3. Your URL: `https://your-app.fly.dev`
