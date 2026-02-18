@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemy Assistance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🤖 Gemy Assistance</h1>
+            <p class="subtitle">Your Personal AI Assistant</p>
+        </div>
+
+        <!-- System Info Bar -->
+        <div class="system-bar" id="systemBar">
+            <span id="batteryInfo">🔋 --</span>
+            <span id="cpuInfo">💻 --</span>
+            <span id="memoryInfo">🧠 --</span>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <p>👋 Hello! I'm Gemy, your personal assistant.</p>
+                <p>Ask me anything or try these commands:</p>
+                <div class="command-chips">
+                    <span class="chip" onclick="sendQuickMessage('battery')">🔋 Battery</span>
+                    <span class="chip" onclick="sendQuickMessage('cpu')">💻 CPU</span>
+                    <span class="chip" onclick="sendQuickMessage('tell me a joke')">😄 Joke</span>
+                    <span class="chip" onclick="sendQuickMessage('/help')">❓ Help</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <input type="text" id="messageInput" placeholder="Type your message..." 
+                   onkeypress="handleKeyPress(event)">
+            <button onclick="sendMessage()" id="sendBtn">
+                <span>➤</span>
+            </button>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <button onclick="clearChat()" class="btn-clear">🗑️ Clear</button>
+            <button onclick="toggleSystemInfo()" class="btn-info">📊 System</button>
+            <button onclick="showHelp()" class="btn-help">❓ Help</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
