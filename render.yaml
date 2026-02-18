@@ -2,7 +2,7 @@ services:
   - type: web
     name: gemy-ai-assistant
     env: python
-    buildCommand: pip install -r requirements-web.txt
+    buildCommand: pip install -r requirements.txt
     startCommand: gunicorn web_app:app
     envVars:
       - key: GROQ_API_KEY

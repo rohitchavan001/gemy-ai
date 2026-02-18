@@ -1,14 +1,7 @@
 groq
-speechrecognition
-pyttsx3
-pyaudio
-tk
-pillow
 psutil
 flask
 flask-cors
 gunicorn
-pyinstaller
 pyperclip
 requests
-pyautogui

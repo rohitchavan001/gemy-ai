@@ -1,7 +1,0 @@
-groq
-psutil
-flask
-flask-cors
-gunicorn
-pyperclip
-requests
